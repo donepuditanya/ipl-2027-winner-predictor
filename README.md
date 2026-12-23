@@ -2,7 +2,7 @@
 
 A machine learning model that predicts the IPL 2027 champion, built on 1,234 matches (2008-2026), tested with walk-forward validation and 50,000 simulated seasons.
 
-**Live dashboard:** https://ap24110011492.github.io/ipl-2027-winner-predictor/
+**Live dashboard:** https://donepuditanya.github.io/ipl-2027-winner-predictor/
 
 ## Result
 - Predicted champion: Royal Challengers Bengaluru (13.7%)
